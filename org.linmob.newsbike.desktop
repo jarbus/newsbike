@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Newsbike
+Comment=Mobile RSS reader
+Exec=newsbike
+Icon=news-symbolic
+Terminal=false
+Type=Application
+Categories=Network;Feed;

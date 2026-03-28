@@ -1,0 +1,5 @@
+#!/bin/sh
+# Wrapper script to launch newsbike from any installation location
+
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+exec python3 "$SCRIPT_DIR/newsbike.py" "$@"
